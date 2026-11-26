@@ -1,7 +1,7 @@
-require("reflect-metadata");
-const express = require("express");
-const mongoose = require("mongoose");
-const booksRouter = require("./routes/books");
+import "reflect-metadata";
+import express from "express";
+import mongoose from "mongoose";
+import booksRouter from "./routes/books";
 
 const app = express();
 app.use(express.json());
